@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>火鸡大逃亡 Turkey Escape</title>
+<style>
+  /* 页面无滚动条，游戏居中，背景与农场场景协调 */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: #2b1d12; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; }
+  #wrap { position: relative; width: 960px; height: 540px; box-shadow: 0 12px 48px rgba(0,0,0,.55); border-radius: 10px; overflow: hidden; }
+  canvas { display: block; width: 960px; height: 540px; background: #87c5e8; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="960" height="540" aria-label="火鸡大逃亡：扮演火鸡逃离感恩节晚餐，跳过障碍、躲开农民，跑满 1500 米"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
